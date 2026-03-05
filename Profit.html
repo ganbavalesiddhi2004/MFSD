@@ -1,0 +1,64 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <title>Total Sales and Profit</title> 
+    <style>
+        body{
+            align-items: center;
+        }
+        h1{
+            color: brown;
+            
+        }
+    </style>
+</head> 
+<body> 
+    <center>
+    <h1>Company Sales Report</h1> 
+    <p> shows the total sales and profit for different products.</p> 
+    <table border="2px" cellpadding="10"> 
+        <!-- Table Heading with Colspan --> 
+        <tr> 
+            <th colspan="4">Total Sales and Profit Report - 2025</th> 
+        </tr> 
+        <!-- Column Headings --> 
+        <tr> 
+            <th rowspan="2">Product</th> 
+            <th colspan="2">Sales</th> 
+            <th rowspan="2">Profit (₹)</th> 
+        </tr> 
+        <!-- Sub Headings --> 
+        <tr> 
+            <th>Quantity</th> 
+            <th>Amount (₹)</th> 
+        </tr> 
+        <!-- Data Rows --> 
+        <tr> 
+            <td>Product:Mobile</td> 
+            <td>500</td> 
+            <td>50,000</td> 
+            <td>10,000</td> 
+        </tr> 
+        <tr> 
+            <td>Product:Laptop</td> 
+            <td>350</td> 
+            <td>42,000</td> 
+            <td>8,000</td> 
+        </tr> 
+        <tr> 
+            <td>Product:Washing Machine</td> 
+            <td>600</td> 
+            <td>72,000</td> 
+            <td>15,000</td> 
+        </tr> 
+        <!-- Total Row with Colspan and Data --> 
+        <tr> 
+            <th colspan="2">Grand Total</th> 
+            <td>1,450</td> <!-- Total Quantity: 500+350+600 -->
+            <td>33,000</td> <!-- Total Profit: 10,000+8,000+15,000 -->
+        </tr> 
+    </table> 
+    </center>
+</body> 
+</html>

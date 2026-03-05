@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QuickRide Car Rentals</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; max-width: 650px; margin: auto; padding: 20px; line-height: 1.6; }
+        table, th, td { border: 1px solid #aaa; border-collapse: collapse; padding: 12px; width: 100%; }
+        th { background-color: #333; color: white; }
+        form { background: #f4f4f4; padding: 20px; border-radius: 8px; border: 1px solid #ddd; }
+        input, select { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background: #ff5722; color: white; border: none; padding: 12px; width: 100%; border-radius: 4px; cursor: pointer; font-size: 16px; }
+    </style>
+</head>
+<body>
+
+    <h1>QuickRide Car Rentals</h1>
+    <p>Affordable and reliable car rentals for your next road trip. Choose from our wide range of well-maintained vehicles.</p>
+
+    <h2>Our Fleet</h2>
+    <ul>
+        <li>Economy Hatchbacks (Easy to park)</li>
+        <li>Luxury Sedans (For comfort)</li>
+        <li>Full-size SUVs (For family trips)</li>
+        <li>Electric Vehicles (Eco-friendly)</li>
+    </ul>
+
+    <h2>Daily Rental Rates</h2>
+    <table>
+        <tr>
+            <th>Vehicle Category</th>
+            <th>Model Example</th>
+            <th>Rate per Day</th>
+        </tr>
+        <tr>
+            <td>Economy</td>
+            <td>Maruti Swift</td>
+            <td>₹1,500</td>
+        </tr>
+        <tr>
+            <td>SUV</td>
+            <td>Hyundai Creta</td>
+            <td>₹3,500</td>
+        </tr>
+    </table>
+
+    <h2>Rental Booking Form</h2>
+    <form>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Vehicle Type:</label>
+        <select>
+            <option>Economy</option>
+            <option>Sedan</option>
+            <option>SUV</option>
+        </select>
+        <label>Pickup Date:</label>
+        <input type="date" required>
+
+        <label>Return Date:</label>
+        <input type="date" required>
+
+        <button type="submit">Check Availability</button>
+    </form>
+
+</body>
+</html>

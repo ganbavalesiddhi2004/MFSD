@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reservation</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: auto; padding: 20px; }
+        table, th, td { border: 1px solid #444; border-collapse: collapse; padding: 10px; width: 100%; }
+        th { background-color: #f8f8f8; }
+        form { background: #fffcf5; padding: 15px; border: 1px solid #ddd; }
+        input, select { width: 100%; padding: 8px; margin: 10px 0; display: block; box-sizing: border-box; }
+        button { background: #d9534f; color: white; border: none; padding: 10px; width: 100%; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <h1>The Golden Plate</h1>
+    <p>Experience fine dining with authentic flavors. Reserve your table for an unforgettable evening.</p>
+
+    <h2>Our Cuisines</h2>
+    <ul>
+        <li>Italian Pasta & Pizza</li>
+        <li>Classic French Pastries</li>
+        <li>Authentic Indian Curries</li>
+        <li>Fresh Japanese Sushi</li>
+    </ul>
+
+    <h2>Popular Menu Items</h2>
+    <table>
+        <tr>
+            <th>Dish Name</th>
+            <th>Cuisine</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Margherita Pizza</td>
+            <td>Italian</td>
+            <td>$14</td>
+        </tr>
+        <tr>
+            <td>Butter Chicken</td>
+            <td>Indian</td>
+            <td>$18</td>
+        </tr>
+    </table>
+
+    <h2>Table Reservation</h2>
+    <form>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Your name" required>
+
+        <label>Guests:</label>
+        <select>
+            <option>1-2 People</option>
+            <option>3-5 People</option>
+            <option>6+ People (Group)</option>
+        </select>
+
+        <label>Date & Time:</label>
+        <input type="datetime-local" required>
+
+        <button type="submit">Book Table</button>
+    </form>
+
+</body>
+</html>
